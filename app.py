@@ -20,7 +20,7 @@ from config import (
 )
 
 st.set_page_config(
-    page_title="MarketRadar V10 — US100 / US30 / DE40",
+    page_title="MarketRadar V11 — US100 / US30 / DE40",
     page_icon="📊",
     layout="wide",
     initial_sidebar_state="collapsed",
@@ -89,7 +89,7 @@ def check_password() -> bool:
     st.session_state["default_pw"] = not configured
 
     st.markdown("<div class='notranslate' translate='no'>", unsafe_allow_html=True)
-    st.subheader("🔐 MarketRadar V10 — Вхід")
+    st.subheader("🔐 MarketRadar V11 — Вхід")
 
     lock_until = st.session_state.get("lock_until", 0.0)
     locked = time.time() < lock_until
@@ -123,7 +123,7 @@ if "selected_tf" not in st.session_state:
     st.session_state["selected_tf"] = DEFAULT_TF
 
 st.markdown("<div class='notranslate' translate='no'>", unsafe_allow_html=True)
-st.markdown("### 📊 MarketRadar V10 — Аналітика рівнів ліквідності")
+st.markdown("### 📊 MarketRadar V11 — Аналітика рівнів ліквідності")
 
 if st.session_state.get("default_pw"):
     st.warning("Використовується пароль за замовчуванням. Задай `APP_PASSWORD` у Secrets (Streamlit Cloud) або змінній середовища.")
